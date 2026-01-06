@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # From Lawn to Living Garden
 
 A static website built with semantic HTML, modular CSS, and progressive enhancement.
@@ -16,4 +17,3 @@ A static website built with semantic HTML, modular CSS, and progressive enhancem
 
 ## Status
 Deployed as a static site. Form submission and backend integration planned.
-
