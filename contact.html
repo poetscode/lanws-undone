@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | From Lawn to Living Garden</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h1>From Lawn to Living Garden</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="contact-intro">
+            <h2>Tell Us About Your Space</h2>
+            <p>
+                If you are curious about transforming your yard into a productive,
+                living system, start here. No obligation — just a conversation.
+            </p>
+        </section>
+
+        <section id="contact-form">
+            <form>
+
+                <label>
+                    Name<br />
+                    <input type="text" name="name" required>
+                </label>
+
+                <label>
+                    Email<br />
+                    <input type="email" name="email" required>
+                </label>
+
+                <label>
+                    Location (city or neighborhood)<br />
+                    <input type="text" name="location">
+                </label>
+
+                <label>
+                    Approximate yard size<br />
+                    <select name="yard-size">
+                        <option value="">Select one</option>
+                        <option value="small">Small (under 500 sq ft)</option>
+                        <option value="medium">Medium (500–2000 sq ft)</option>
+                        <option value="large">Large (2000+ sq ft)</option>
+                    </select>
+                </label>
+
+                <fieldset>
+                    <legend>What are you interested in?</legend>
+
+                    <label>
+                        <input type="checkbox" name="interest" value="food">
+                        Food garden
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interest" value="herbs">
+                        Herbs / raised beds
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interest" value="orchard">
+                        Orchard / perennials
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interest" value="pollinators">
+                        Pollinator meadow
+                    </label>
+                </fieldset>
+
+                <label>
+                    Tell us a bit about your goals<br />
+                    <textarea name="message" rows="5"></textarea>
+                </label>
+
+                <button type="submit">Start the Conversation</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 From Lawn to Living Garden</p>
+    </footer>
+
+</body>
+
+</html>
